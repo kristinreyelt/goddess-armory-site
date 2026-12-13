@@ -18,7 +18,7 @@ h1,h2,h3,h4{font-family:var(--title);font-weight:400;letter-spacing:.04em;line-h
 /* header: mirrors the Adobe Portfolio header (nav left, wordmark centered, social right) */
 .site-header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--cream) 96%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid transparent;transition:border-color .3s}
 .site-header.scrolled{border-color:var(--line)}
-.hdr{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:84px}
+.hdr{display:grid;grid-template-columns:1fr auto 1fr;column-gap:28px;align-items:center;height:84px}
 .nav{display:flex;gap:26px}
 .nav a{font-family:var(--title);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--brown)}
 .nav a.on,.nav a:hover{color:var(--dark);font-weight:700}
@@ -216,7 +216,7 @@ footer .social svg{fill:var(--cream)}
 /* split hero: deck typography panel + portfolio-style image grid */
 .hsplit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);min-height:calc(100vh - 84px);padding:0;background:var(--dark);color:var(--cream)}
 .hs-text{display:flex;flex-direction:column;justify-content:space-between;padding:90px 56px 40px max(32px,calc((100vw - var(--w))/2 + 32px))}
-.hs-text h1{font-size:clamp(40px,4.7vw,80px);letter-spacing:.06em;margin:22px 0 24px}
+.hs-text h1{font-size:clamp(36px,3.3vw,58px);letter-spacing:.03em;margin:22px 0 24px}
 .hs-text p{font-size:22px;max-width:520px;opacity:.9}
 .hs-text .kicker{color:var(--accent-l)}
 .hs-text .ctas{margin-top:36px;display:flex;gap:12px;flex-wrap:wrap}
@@ -241,6 +241,9 @@ footer .social svg{fill:var(--cream)}
 .reel .play:after{content:"";position:absolute;left:34px;top:26px;border-left:22px solid var(--cream);border-top:16px solid transparent;border-bottom:16px solid transparent}
 .hs-art span{overflow:hidden;display:block}
 .nav a{letter-spacing:.14em}
-@media (max-width:1500px){.hdr-right .social{display:none}.nav{gap:18px}}
+@media (max-width:1300px){.hdr-right .social{display:none}.nav{gap:18px}}
+@media (max-width:1400px) and (min-width:1181px){.nav{gap:15px}.nav a{letter-spacing:.11em}}
 @media (max-width:1180px) and (min-width:981px){.nav a{font-size:11px;letter-spacing:.1em}.nav{gap:14px}.wordmark{font-size:18px}}
 @media (max-width:600px){.hdr .btn{display:none}}
+.hdr-right a,.hdr .btn{white-space:nowrap}
+.wrap.hdr{max-width:1640px}.wordmark{white-space:nowrap}
