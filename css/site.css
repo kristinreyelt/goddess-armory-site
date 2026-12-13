@@ -215,7 +215,7 @@ footer .social svg{fill:var(--cream)}
 }
 /* split hero: deck typography panel + portfolio-style image grid */
 .hsplit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);min-height:calc(100vh - 84px);padding:0;background:var(--hero);color:var(--cream)}
-.hs-text{display:flex;flex-direction:column;justify-content:space-between;padding:90px 56px 40px max(32px,calc((100vw - var(--w))/2 + 32px))}
+.hs-text{display:flex;flex-direction:column;justify-content:space-between;padding:90px 56px 40px max(32px,calc((100vw - 1640px)/2 + 32px))}
 .hs-text h1{font-size:clamp(36px,3.3vw,58px);letter-spacing:.03em;margin:22px 0 24px}
 .hs-text p{font-size:22px;max-width:520px;opacity:.9}
 .hs-text .kicker{color:var(--accent-l)}
