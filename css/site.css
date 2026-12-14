@@ -112,9 +112,9 @@ table.prices td{padding:16px 12px;border-bottom:1px solid var(--line);vertical-a
 /* concept page */
 .c-hero{min-height:76vh}
 .ba{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.ba figure{position:relative}
+.ba figure{position:relative;margin:0}
 .ba figcaption,.label{position:absolute;top:14px;left:14px;background:color-mix(in srgb,var(--dark) 78%,transparent);color:var(--cream);font-family:var(--title);font-size:11px;letter-spacing:.24em;text-transform:uppercase;padding:7px 12px}
-.ba img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.ba img{width:100%;aspect-ratio:var(--ba-ar,4/3);object-fit:contain;background:var(--paper)}
 .refs{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
 .refs img{width:100%;aspect-ratio:1;object-fit:cover}
 .draw{display:grid;grid-template-columns:2fr 1fr;gap:10px}
