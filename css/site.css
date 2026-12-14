@@ -236,7 +236,7 @@ footer .social svg{fill:var(--cream)}
 @media (max-width:1180px){.hdr-right .social{display:none}}
 @media (max-width:980px){.hsplit{grid-template-columns:1fr;min-height:0}.hs-text{padding:60px 22px 30px}.hs-art{height:520px}.hs-one img{max-height:none}.armor-link{display:none}.m-only{display:block}}
 .reel{position:relative;display:block;max-width:420px;margin-left:auto}
-.reel img{width:100%;aspect-ratio:9/16;object-fit:cover}
+.reel img,.reel video{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:var(--dark)}
 .reel .play{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px;border-radius:50%;border:1px solid var(--cream);background:color-mix(in srgb,var(--dark) 45%,transparent)}
 .reel .play:after{content:"";position:absolute;left:34px;top:26px;border-left:22px solid var(--cream);border-top:16px solid transparent;border-bottom:16px solid transparent}
 .hs-art span{overflow:hidden;display:block}
