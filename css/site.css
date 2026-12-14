@@ -247,3 +247,9 @@ footer .social svg{fill:var(--cream)}
 @media (max-width:600px){.hdr .btn{display:none}}
 .hdr-right a,.hdr .btn{white-space:nowrap}
 .wrap.hdr{max-width:1640px}.wordmark{white-space:nowrap}
+.pal{display:flex;flex-wrap:wrap;gap:18px 14px;margin-top:34px;max-width:560px}
+.pal .sw{display:flex;flex-direction:column;width:92px}
+.pal .sw span{display:block;width:100%;aspect-ratio:1;border:1px solid var(--line-d)}
+.pal .sw b{font-family:var(--title);font-weight:400;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;margin-top:10px;line-height:1.3}
+.pal .sw i{font-style:normal;font-size:13px;opacity:.6;margin-top:3px;letter-spacing:.04em}
+@media (max-width:600px){.pal .sw{width:calc(33% - 10px)}}
